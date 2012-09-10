@@ -1,0 +1,31 @@
+=============
+Release Notes
+=============
+
+.. contents::
+  :local:
+  :depth: 1
+
+The distributions are available from the Maven central repository.
+
+Robot Framework Maven Plugin 1.0.1
+==================================
+
+Robot Framework Maven Plugin 1.0.1 fixes support for Maven 2.
+
+All fixes and enhancements in 1.0.1:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 5`_   Medium   Plugin is broken on Maven 2
+============ ======== ===========================================================================
+
+.. _Issue 5: https://github.com/robotframework/MavenPlugin/issues/5
+
+Altogether 1 issue.
+
+Robot Framework Maven Plugin 1.0.0
+==================================
+
+First version.
