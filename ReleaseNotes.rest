@@ -8,6 +8,24 @@ Release Notes
 
 The distributions are available from the Maven central repository.
 
+Robot Framework Maven Plugin 1.0.2
+==================================
+
+Robot Framework Maven Plugin 1.0.2 Fixes Backwards compatibility with old tests and broken confi
+gurations
+
+All fixes and enhancements in 1.0.2:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 6`_   Medium   Backwards compatibility with old tests/includes configurations broken
+============ ======== ===========================================================================
+
+.. _Issue 6: https://github.com/robotframework/MavenPlugin/issues/6
+
+Altogether 1 issue.
+
 Robot Framework Maven Plugin 1.0.1
 ==================================
 
