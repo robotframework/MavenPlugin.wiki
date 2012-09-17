@@ -8,11 +8,30 @@ Release Notes
 
 The distributions are available from the Maven central repository.
 
+Robot Framework Maven Plugin 1.0.3
+==================================
+
+Robot Framework Maven Plugin 1.0.3 fixes verify goal to skip if the test execution phase is 
+skipped.
+
+All fixes and enhancements in 1.0.3:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 7`_   Medium   Skipping test execution should also skip test verification
+============ ======== ===========================================================================
+
+.. _Issue 7: https://github.com/robotframework/MavenPlugin/issues/6
+
+Altogether 1 issue.
+
+
 Robot Framework Maven Plugin 1.0.2
 ==================================
 
-Robot Framework Maven Plugin 1.0.2 Fixes Backwards compatibility with old tests and broken confi
-gurations
+Robot Framework Maven Plugin 1.0.2 Fixes Backwards compatibility with old tests and broken 
+configurations
 
 All fixes and enhancements in 1.0.2:
 
