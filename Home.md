@@ -1,1 +1,5 @@
-Welcome to the MavenPlugin wiki!
+Robot Framework Maven Plugin
+============================
+
+* http://robotframework.github.com/MavenPlugin/
+* [[ReleaseNotes]]
