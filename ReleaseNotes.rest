@@ -22,7 +22,7 @@ All fixes and enhancements in 1.0.3:
 `Issue 7`_   Medium   Skipping test execution should also skip test verification
 ============ ======== ===========================================================================
 
-.. _Issue 7: https://github.com/robotframework/MavenPlugin/issues/6
+.. _Issue 7: https://github.com/robotframework/MavenPlugin/issues/7
 
 Altogether 1 issue.
 
