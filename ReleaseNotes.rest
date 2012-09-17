@@ -8,6 +8,24 @@ Release Notes
 
 The distributions are available from the Maven central repository.
 
+
+Robot Framework Maven Plugin 1.0.4
+==================================
+
+Robot Framework Maven Plugin 1.0.4 adds support for version configuration to libdoc mojo.
+
+All fixes and enhancements in 1.0.4:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 8`_   Medium   Libdoc should support --version in configuration
+============ ======== ===========================================================================
+
+.. _Issue 8: https://github.com/robotframework/MavenPlugin/issues/8
+
+Altogether 1 issue.
+
 Robot Framework Maven Plugin 1.0.3
 ==================================
 
