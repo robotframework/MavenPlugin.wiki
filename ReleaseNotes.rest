@@ -8,6 +8,24 @@ Release Notes
 
 The distributions are available from the Maven central repository.
 
+Robot Framework Maven Plugin 1.0.5
+==================================
+
+Robot Framework Maven Plugin 1.0.5 adds support for configuring argument file from the command prompt and fixes classpath problem that prevented run and libdoc from working in the same run.
+
+All fixes and enhancements in 1.0.5:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 11`_  Medium   Fix support for argumentFile
+`Issue 9`_   Medium   the run goal causes an AnnotationLibrary to have no keywords during the libdoc goal
+============ ======== ===========================================================================
+
+.. _Issue 11: https://github.com/robotframework/MavenPlugin/issues/11
+.. _Issue 9: https://github.com/robotframework/MavenPlugin/issues/9
+
+Altogether 2 issues.
 
 Robot Framework Maven Plugin 1.0.4
 ==================================
