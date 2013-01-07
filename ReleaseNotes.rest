@@ -8,6 +8,23 @@ Release Notes
 
 The distributions are available from the Maven central repository.
 
+Robot Framework Maven Plugin 1.0.6
+==================================
+
+Robot Framework Maven Plugin 1.0.6 clarifies the docs for libdoc mojo and updates to robot version 2.7.6.
+
+All fixes and enhancements in 1.0.6:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 13`_  Medium   Document how libdoc handles .java targets
+============ ======== ===========================================================================
+
+.. _Issue 13: https://github.com/robotframework/MavenPlugin/issues/13
+
+Altogether 1 issue.
+
 Robot Framework Maven Plugin 1.0.5
 ==================================
 
