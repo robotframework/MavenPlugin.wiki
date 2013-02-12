@@ -8,6 +8,23 @@ Release Notes
 
 The distributions are available from the Maven central repository.
 
+Robot Framework Maven Plugin 1.0.7
+==================================
+
+Robot Framework Maven Plugin 1.0.7 adds the possibility to execute robot in external process. This also allows setting environment variables for the test run.
+
+All fixes and enhancements in 1.0.7:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 4`_   Medium   Possibility to set environment variables for the execution
+============ ======== ===========================================================================
+
+.. _Issue 4: https://github.com/robotframework/MavenPlugin/issues/4
+
+Altogether 1 issue.
+
 Robot Framework Maven Plugin 1.0.6
 ==================================
 
