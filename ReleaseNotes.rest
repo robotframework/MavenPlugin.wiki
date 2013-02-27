@@ -6,7 +6,7 @@ Release Notes
   :local:
   :depth: 1
 
-The distributions are available from the Maven central repository.
+The distributions are available from the Maven central repository. See http://robotframework.github.com/MavenPlugin/ for plugin documentation.
 
 Robot Framework Maven Plugin 1.0.8
 ==================================
