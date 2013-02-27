@@ -11,7 +11,7 @@ The distributions are available from the Maven central repository. See http://ro
 Robot Framework Maven Plugin 1.0.8
 ==================================
 
-Robot Framework Maven Plugin 1.0.8 adds the possibility to modify classpath of the external process. Now it is also possible to pass variables from the command line to the external process.
+Robot Framework Maven Plugin 1.0.8 adds the possibility to modify classpath of the external process. Now it is also possible to pass variables from the command line.
 
 All fixes and enhancements in 1.0.8:
 
