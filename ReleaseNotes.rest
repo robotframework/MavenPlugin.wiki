@@ -11,7 +11,7 @@ The distributions are available from the Maven central repository. See http://ro
 Robot Framework Maven Plugin 1.1
 ================================
 
-Robot Framework Maven Plugin 1.1 includes new testdoc goal. When robot is executed in an external process, it is also now possible to set jvm options. Thanks to Gaurav Arora and Dezider Mesko for implementing these new features.
+Robot Framework Maven Plugin 1.1 includes new testdoc goal for generating high level documentation based on test cases. When robot is executed in an external process, it is also now possible to set jvm options. Many thanks to Gaurav Arora and Dezider Mesko for contributing these new features.
 
 All fixes and enhancements in 1.1:
 
