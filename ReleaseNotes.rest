@@ -8,6 +8,27 @@ Release Notes
 
 The distributions are available from the Maven central repository. See http://robotframework.github.com/MavenPlugin/ for plugin documentation.
 
+Robot Framework Maven Plugin 1.1
+================================
+
+Robot Framework Maven Plugin 1.1 includes new testdoc goal for generating test documentation. When robot is executed in an external process, it is now possible to set jvm options. Thanks to Gaurav Arora and Dezider Mesko for implementing these new features.
+
+All fixes and enhancements in 1.1:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 2`_   Medium   Support for Testdoc
+`Issue 19`_  Medium   JVM arguments parameter added
+`Issue 20`_  Medium   CLASSPATH variable is prepended to existing classpath.
+============ ======== ===========================================================================
+
+.. _Issue 2: https://github.com/robotframework/MavenPlugin/issues/2
+.. _Issue 19: https://github.com/robotframework/MavenPlugin/issues/19
+.. _Issue 20: https://github.com/robotframework/MavenPlugin/issues/20
+
+Altogether 3 issues.
+
 Robot Framework Maven Plugin 1.0.8
 ==================================
 
