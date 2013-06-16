@@ -12,8 +12,8 @@ Robot Framework Maven Plugin 1.2
 ================================
 
 Robot Framework Maven Plugin 1.2 updates Robot Framework dependency version to 2.8.1. This allows
-verification ignore non critical failures and setting log file to NONE will now stop the Framework
-from reading the output.xml. This can diminish memory usage.
+verify goal to ignore non critical failures and also memory usage of the plugin can now be diminished
+by disabling the log file.
 
 All fixes and enhancements in 1.2:
 
