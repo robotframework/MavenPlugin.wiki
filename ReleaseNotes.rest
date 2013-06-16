@@ -8,6 +8,28 @@ Release Notes
 
 The distributions are available from the Maven central repository. See http://robotframework.github.com/MavenPlugin/ for plugin documentation.
 
+Robot Framework Maven Plugin 1.2
+================================
+
+Robot Framework Maven Plugin 1.2 updates Robot Framework dependency version to 2.8.1. This allows
+verification ignore non critical failures and setting log file to NONE will now stop the Framework
+from reading the output.xml. This can diminish memory usage.
+
+All fixes and enhancements in 1.2:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 10`_  Medium   output.xml still read when passing -l NONE and -r NONE
+`Issue 12`_  Medium   Non critical failures cause verification to fail
+============ ======== ===========================================================================
+
+.. _Issue 10: https://github.com/robotframework/MavenPlugin/issues/10
+.. _Issue 12: https://github.com/robotframework/MavenPlugin/issues/12
+
+Altogether 2 issues.
+
+
 Robot Framework Maven Plugin 1.1
 ================================
 
