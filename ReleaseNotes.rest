@@ -8,6 +8,22 @@ Release Notes
 
 The distributions are available from the Maven central repository. See http://robotframework.github.com/MavenPlugin/ for plugin documentation.
 
+
+Robot Framework Maven Plugin 1.3
+================================
+
+Robot Framework Maven Plugin 1.3 updates Robot Framework dependency version to 2.8.3 and add support for runFailed option, which came in Robot Framework 2.8. Thanks to Dezider Mesko for contributing the new option!
+
+All fixes and enhancements in 1.3:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 22`_  Medium   Retry failed
+============ ======== ===========================================================================
+
+.. _Issue 22: https://github.com/robotframework/MavenPlugin/issues/22
+
 Robot Framework Maven Plugin 1.2
 ================================
 
