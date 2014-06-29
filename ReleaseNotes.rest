@@ -8,6 +8,21 @@ Release Notes
 
 The distributions are available from the Maven central repository. See http://robotframework.github.com/MavenPlugin/ for plugin documentation.
 
+Robot Framework Maven Plugin 1.4.2
+==================================
+
+Robot Framework Maven Plugin 1.4.2 updates some of the dependencies, most importantly it updates the Robot Framework version to 2.8.5.
+
+All fixes and enhancements in 1.4.2:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 26`_  Medium   Need new release after updating to robot framework 2.8.5
+============ ======== ===========================================================================
+
+.. _Issue 26: https://github.com/robotframework/MavenPlugin/issues/26
+
 Robot Framework Maven Plugin 1.4.1
 ==================================
 
