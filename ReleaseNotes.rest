@@ -8,6 +8,23 @@ Release Notes
 
 The distributions are available from the Maven central repository. See http://robotframework.github.com/MavenPlugin/ for plugin documentation.
 
+Robot Framework Maven Plugin 1.4.5
+==================================
+
+Robot Framework Maven Plugin 1.4.5 updates some of the dependencies, including the Robot Framework version to 2.9.1. The external runner now also uses the same Robot version that has been configured for the plugin.
+
+All fixes and enhancements in 1.4.5:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 36`_  Medium   Support for RobotFramework 2.9
+`Issue 37`_  Medium   External runner should use the robot configured to pom
+============ ======== ===========================================================================
+
+.. _Issue 36: https://github.com/robotframework/MavenPlugin/issues/36
+.. _Issue 37: https://github.com/robotframework/MavenPlugin/issues/37
+
 Robot Framework Maven Plugin 1.4.4
 ==================================
 
